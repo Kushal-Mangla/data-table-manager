@@ -1,0 +1,11 @@
+name,email,age,role,department,location
+John Doe,john@example.com,28,Developer,Engineering,New York
+Jane Smith,jane@example.com,32,Designer,Design,San Francisco
+Bob Johnson,bob@example.com,45,Manager,Operations,Chicago
+Alice Brown,alice@example.com,26,Developer,Engineering,Austin
+Charlie Wilson,charlie@example.com,35,Analyst,Analytics,Seattle
+Sarah Davis,sarah@example.com,29,Developer,Engineering,Boston
+Michael Lee,michael@example.com,38,Designer,Design,Los Angeles
+Emily Taylor,emily@example.com,31,Manager,Sales,Miami
+David Martinez,david@example.com,27,Analyst,Analytics,Denver
+Lisa Anderson,lisa@example.com,33,Developer,Engineering,Portland
